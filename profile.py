@@ -1,4 +1,4 @@
-full_name = "Amir Easley"
+full_name = "N/A" # i had to change it to not leak my name online
 nickname = "zen"
 age = 16
 used_python_before = False
